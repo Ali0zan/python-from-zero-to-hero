@@ -1,0 +1,4 @@
+=== GÜNLÜK MOTOR VE KURYE RAPORU ===
+Kurye Adı: Ali Ozan
+Aktif Araç: Honda Dio
+Rapor Durumu: Başarılı
